@@ -1,10 +1,10 @@
 {
-  "name": "bettershell",
-  "displayName": "BetterShell",
-  "version": "1.0.0",
+  "name": "bettershell-resume-builder",
+  "displayName": "BetterShell Resume Builder",
+  "version": "1.0.1",
   "description": "BetterShell, the résumé builder: tailored one-page résumés as finished PDFs, honest reviews from measurements of the page, a saved profile built by interview, and a job search kept as you talk.",
   "author": {
-    "name": "BetterShell",
+    "name": "BetterShell Resume Builder",
     "url": "https://bettershell.ai"
   },
   "homepage": "https://bettershell.ai/claude-resume-connector",
@@ -20,5 +20,5 @@
   "documentationUrl": "https://bettershell.ai/bettershell-in-chatgpt-and-claude",
   "supportUrl": "https://bettershell.ai/bettershell-in-chatgpt-and-claude",
   "termsOfServiceUrl": "https://bettershell.ai/terms",
-  "repository": "https://github.com/bettershell/bettershell-claude-plugin"
+  "repository": "https://github.com/bettershell-resume-builder/bettershell-claude-plugin"
 }
